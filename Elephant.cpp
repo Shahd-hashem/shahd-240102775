@@ -20,19 +20,6 @@ int main(){
         }
         }
     cout<<"the minimum number of steps the elephant will take to reach his friend is: "<<step;
-    // else{
-    //     if(x<=10){
-    //         step=2;
-        
-
-    
-    // else{
-    //     if(x%5==0){
-    //         step=x/5;
-    //     }
-    //     else{
-    //         step=(x/5)+1;
-    //     }
-    // }
+   
     return 0;
 }

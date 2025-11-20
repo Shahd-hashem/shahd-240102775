@@ -33,38 +33,6 @@ int main(){
 
 
 
-    // if(calc.find('+')){
-    //     arr[i]=int(calc[calc.find('+')-1]);
-
-
-        // arr[i]=stoi(calc.substr(0,calc.find('+')));
-        // calc=calc.substr(calc.find('+')+1);
-
-
-    // if(c=='+'||c=='-'||c=='*'||c=='/'){
-        //     cout<<"the result is: ";
-        //     int left=stoi(calc.substr(0,calc.find(c)));
-        //     int right=stoi(calc.substr(calc.find(c)+1));
-        //     switch(c){
-        //         case '+':
-        //             cout<<left+right;
-        //             break;
-        //         case '-':
-        //             cout<<left-right;
-        //             break;
-        //         case '*':
-        //             cout<<left*right;
-        //             break;
-        //         case '/':
-        //             if(right!=0){
-        //                 cout<<left/right;
-        //             }
-        //             else{
-        //                 cout<<"Error: Division by zero!";
-        //             }
-        //             break;
-        //     }
-        // }
     }
     return 0;
 }
